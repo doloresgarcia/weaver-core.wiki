@@ -1,7 +1,7 @@
 This is an example script to train on 4 GPUS. It will log the training in wandb, you need to create and account and log in before you run this. 
 You can create a conda env like in the readme or start a container as:
 `export SINGULARITY_CACHEDIR=/home/mgarciam/cache`
-`singularity  shell   -B /eos -B /afs  --nv docker://dologarcia/colorsinglet:v4`
+`singularity  shell   -B /eos -B /afs  --nv docker://dologarcia/gatr:v0`
 Then once inside the container:
 
 `wandb login`
